@@ -58,6 +58,9 @@ Component-Driven Design: Reusable UI components styled comprehensively via utili
 - Cart persists across reloads
 - Fully responsive
 
+## Project Setup
+First Have to Instal the Node.js . If you want to run this project then downnload and unzip into folder after that open the Terminal in that folder then run locally method,
+
 ## Run locally
 
 ```bash
