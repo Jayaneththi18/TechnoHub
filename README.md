@@ -1,4 +1,4 @@
-# TechnoHub — Gaming & Computer Accessories Store
+# TechnoHub — Gaming & Computer Accessories Store   ## 📸 UI Preview :"https://github.com/user-attachments/assets/883e7e19-d40f-457c-be2a-2892737afff5" , "https://github.com/user-attachments/assets/3052f9cf-8c48-4d94-95d7-f512256c5c37"
 
 💎 Key Features & Architecture
 The application is structured into a rigorous architectural setup split across two primary operational management vectors:
@@ -57,6 +57,9 @@ Component-Driven Design: Reusable UI components styled comprehensively via utili
 - Account creation, login, logout (localStorage-based — demo only)
 - Cart persists across reloads
 - Fully responsive
+
+## Project Setup
+First Have to Instal the Node.js . If you want to run this project then downnload and unzip into folder after that open the Terminal in that folder then run locally method,
 
 ## Run locally
 
