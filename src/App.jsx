@@ -1,17 +1,17 @@
-import { Routes, Route } from 'react-router-dom'
-import Navbar from './components/Navbar.jsx'
-import Footer from './components/Footer.jsx'
-import LiveChat from './components/LiveChat.jsx'
-import Home from './pages/Home.jsx'
-import Products from './pages/Products.jsx'
-import ProductDetail from './pages/ProductDetail.jsx'
-import Cart from './pages/Cart.jsx'
-import About from './pages/About.jsx'
-import Contact from './pages/Contact.jsx'
-import Login from './pages/Login.jsx'
-import Signup from './pages/Signup.jsx'
-import Admin from './pages/Admin.jsx'
-import NotFound from './pages/NotFound.jsx'
+import { Route, Routes } from "react-router-dom";
+import Footer from "./components/Footer.jsx";
+import LiveChat from "./components/LiveChat.jsx";
+import Navbar from "./components/Navbar.jsx";
+import About from "./pages/About.jsx";
+import Admin from "./pages/Admin.jsx";
+import Cart from "./pages/Cart.jsx";
+import Contact from "./pages/Contact.jsx";
+import Home from "./pages/Home.jsx";
+import Login from "./pages/Login.jsx";
+import NotFound from "./pages/NotFound.jsx";
+import ProductDetail from "./pages/ProductDetail.jsx";
+import Products from "./pages/Products.jsx";
+import Signup from "./pages/Signup.jsx";
 
 export default function App() {
   return (
@@ -20,6 +20,7 @@ export default function App() {
       <main className="flex-1">
         <Routes>
           <Route path="/" element={<Home />} />
+          <Route path="/home" element={<Home />} />
           <Route path="/products" element={<Products />} />
           <Route path="/products/:id" element={<ProductDetail />} />
           <Route path="/cart" element={<Cart />} />
@@ -34,5 +35,5 @@ export default function App() {
       <Footer />
       <LiveChat />
     </div>
-  )
+  );
 }
